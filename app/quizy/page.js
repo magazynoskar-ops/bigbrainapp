@@ -18,6 +18,11 @@ export default function QuizyPage() {
             href="/quizy/wielki-test-powtorzeniowy-samorzad-terytorialny"
             title="WIELKI TEST POWTÓRZENIOWY – SAMORZĄD TERYTORIALNY"
           />
+          <Tile
+            href="/quizy/imiona-i-nazwiska-samorzady"
+            title="Imiona i nazwiska - samorządy"
+          />
+          <Tile href="/quizy/cit-pit-samorzady" title="CIT / PIT - samorządy" />
         </section>
         <Link href="/" className="back">
           Powrót do strony głównej

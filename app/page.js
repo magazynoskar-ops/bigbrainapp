@@ -15,6 +15,11 @@ export default function HomePage() {
             title="Materiały powtórzeniowe"
             description="Powtórka przed konkursem i testami."
           />
+          <Tile
+            href="/nauka-slowek"
+            title="Nauka słówek"
+            description="Ćwicz pojęcia i definicje w zestawach."
+          />
         </section>
       </div>
     </main>

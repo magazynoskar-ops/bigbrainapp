@@ -226,9 +226,38 @@ a {
   font-size: 1.2rem;
 }
 
+.quiz-card.open-correct {
+  background: var(--correct);
+}
+
+.quiz-card.open-wrong {
+  background: var(--wrong);
+}
+
 .quiz-options {
   display: grid;
   gap: 0.5rem;
+}
+
+.open-answer-input {
+  width: 100%;
+  border: 2px solid var(--fg);
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Jersey 15", sans-serif;
+  font-size: 1.1rem;
+  padding: 0.45rem 0.6rem;
+}
+
+.tax-input-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.6rem;
+}
+
+.tax-input-row {
+  display: grid;
+  gap: 0.25rem;
 }
 
 .quiz-option {
